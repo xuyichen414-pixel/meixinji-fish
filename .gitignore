@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# auth.js / oauth-bootstrap.js 为开源版占位文件（无密钥），Pages 部署需要，随仓库发布
+
+# 环境与密钥
+.env
+.env.*
+*.local.js
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
